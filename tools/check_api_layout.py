@@ -42,7 +42,7 @@ mod=(api/'mod.rs').read_text()
 assert 'pub mod methods;' in mod and 'pub mod objects;' in mod
 assert 'pub mod full;' not in mod and 'java_parity' not in mod
 package_files = subprocess.check_output(
-    ['cargo', 'package', '--list', '--offline', '--allow-dirty', '-p', 'nyagram'],
+    ['cargo', 'package', '--list', '--locked', '--allow-dirty', '-p', 'nyagram'],
     cwd=root,
     text=True,
 ).splitlines()
