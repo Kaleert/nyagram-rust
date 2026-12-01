@@ -1,0 +1,16 @@
+/target
+/yepclick-rust/
+.env
+.env.*
+!.env.example
+*.zip
+*.tar.gz
+*.pem
+*.key
+
+/sessions.sqlite
+/sessions.sqlite-wal
+/sessions.sqlite-shm
+
+__pycache__/
+*.pyc
